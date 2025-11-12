@@ -1,0 +1,6 @@
+Title: Introduction to Cloudflare Vectorize
+
+URL: https://developers.cloudflare.com/vectorize/
+
+Cloudflare Vectorize is a globally distributed vector database. It allows you to build AI-powered applications by storing and querying vector embeddings at the edge, close to users.
+Vectorize is designed to be used with Cloudflare Workers. It's best for building applications that require fast similarity search, such as Retrieval-Augmented Generation (RAG), recommendation engines, or anomaly detection. It supports common distance metrics like cosine similarity.

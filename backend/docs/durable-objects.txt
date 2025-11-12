@@ -1,0 +1,7 @@
+Title: Using Durable Objects
+
+URL: https://developers.cloudflare.com/durable-objects/
+
+Durable Objects provide a way to manage stateful workloads on Cloudflare.
+Durable Objects offer a single-threaded, transactionally-consistent storage API for coordinating and storing state unlike stateless Workers.
+Each Durable Object has a unique ID and runs in a single location, ensuring that all operations for a specific object are serialized. This makes them ideal for building applications like real-time chat, collaborative documents, or game lobbies where you need a single point of coordination.

@@ -1,0 +1,8 @@
+Title: What are Cloudflare Workers?
+
+URL: https://developers.cloudflare.com/workers/
+
+Cloudflare Workers provides a serverless execution environment that allows you to create and deploy applications and services at the edge.
+It runs on Cloudflare's global network, meaning code is executed in data centers close to users which reduces latency.
+Workers are built on V8 isolates, not containers, making them incredibly fast to start (under 5ms) and highly scalable.
+Workers can be used as a layer 7 proxy intercept and modify HTTP requests, build entire applications, or integrate with other Cloudflare services.
