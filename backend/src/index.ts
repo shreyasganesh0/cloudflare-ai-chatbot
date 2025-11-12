@@ -1,4 +1,5 @@
 import { Hono } from 'hono';
+import { cors } from 'hono/cors';
 
 export interface Env {
 	AI: Ai;
@@ -85,7 +86,8 @@ export class ChatSession {
 
 const app = new Hono<{ Bindings: Env }>();
 
-// This endpoint now just forwards the request to a Durable Object.
+app.use(cors());
+
 app.post('/chat', async (c) => {
 	const doId = c.env.CHAT_SESSION.idFromName('test-session');
 	const stub = c.env.CHAT_SESSION.get(doId);
@@ -93,7 +95,6 @@ app.post('/chat', async (c) => {
 	return stub.fetch(c.req.raw);
 });
 
-// A simple root endpoint to check if the worker is running
 app.get('/', (c) => {
 	return c.text('Cloudflare AI Assistant is running!');
 });

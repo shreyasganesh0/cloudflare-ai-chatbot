@@ -35,8 +35,7 @@ function App() {
     setIsLoading(true);
 
     try {
-      // Send the message to our backend Worker
-      const res = await fetch('https://cloudflare-ai-assistant.vansi-ganeshs.workers.dev', {
+      const res = await fetch('https://cloudflare-ai-assistant.vansi-ganeshs.workers.dev/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: input }),
