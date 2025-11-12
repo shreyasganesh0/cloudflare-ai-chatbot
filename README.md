@@ -1,4 +1,5 @@
 # Cloudflare AI Internship Application
+![demo](https://github.com/user-attachments/assets/4985b9bd-66a6-4beb-996f-af2e9b3bf6da)
 
 This is my submission for the optional AI-powered application assignment. I built a full-stack, AI-powered RAG (Retrieval-Augmented Generation) assistant that answers questions about Cloudflare's own documentation.
 
